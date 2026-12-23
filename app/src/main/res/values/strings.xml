@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CYBER ACCOUNT AI</string>
+    <string name="notification_channel_workflow_name">Cyber Workflow Alerts</string>
+    <string name="notification_channel_workflow_desc">Real-time notifications for workflow status, security checks, and manual OTP prompts.</string>
+    <string name="notification_channel_system_name">Cyber System Events</string>
+    <string name="notification_channel_system_desc">Connection status and terminal audit alerts.</string>
+</resources>

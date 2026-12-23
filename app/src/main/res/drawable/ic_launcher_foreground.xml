@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Cyber Shield -->
+    <path
+        android:fillColor="#090D09"
+        android:strokeColor="#00FF41"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="miter"
+        android:pathData="M54,23L79,33V56C79,71 67,81 54,86C41,81 29,71 29,56V33L54,23Z" />
+
+    <!-- Inner Geometric Security Frame -->
+    <path
+        android:strokeColor="#1F8B35"
+        android:strokeWidth="1.2"
+        android:pathData="M54,29L73,37V55C73,66 64,74 54,78C44,74 35,66 35,55V37L54,29Z" />
+
+    <!-- Cyber Terminal Prompt >_ -->
+    <path
+        android:strokeColor="#39FF70"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="square"
+        android:strokeLineJoin="miter"
+        android:pathData="M43,47L51,54L43,61" />
+
+    <path
+        android:strokeColor="#00FF41"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="square"
+        android:pathData="M55,61H66" />
+
+    <!-- AI Circuit Nodes -->
+    <path
+        android:fillColor="#00FF41"
+        android:pathData="M54,34m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#00CC33"
+        android:pathData="M39,41m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0" />
+    <path
+        android:fillColor="#00CC33"
+        android:pathData="M69,41m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0" />
+</vector>
